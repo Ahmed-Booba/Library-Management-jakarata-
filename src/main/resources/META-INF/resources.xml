@@ -1,0 +1,9 @@
+<resources>
+    <Resource id="InventoryDataSource" type="javax.sql.DataSource">
+        JdbcDriver = com.mysql.cj.jdbc.Driver
+        JdbcUrl = jdbc:mysql://localhost:3306/librarydb?useSSL=false&amp;allowPublicKeyRetrieval=true&amp;serverTimezone=UTC
+        UserName = root
+        Password = ahmed25292548
+        JtaManaged = true
+    </Resource>
+</resources>
